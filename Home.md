@@ -266,7 +266,11 @@ Link to the functional description: https://github.com/orgs/Magneto-Freelance/pr
 5. When a user sends a message to another through the chat, this message must be delivered to the recipient within a maximum of one second.
 
 
-**3.5 **
+**3.5  Logical database requirements**
+
+
+
+
 
 _**4. Video**_
 
