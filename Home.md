@@ -79,6 +79,10 @@ c) The software must address the challenge freelancers face in finding jobs that
 
 d) The application should be compatible with both computers and mobile devices. Two-factor authentication will operate by sending a code to the user's registered email and requesting input.
 
+_**4. Video**_
+
+Link: https://youtu.be/FJDjYj05W40?si=IwS6H-c_yv70ctOP
+
 
 
 
