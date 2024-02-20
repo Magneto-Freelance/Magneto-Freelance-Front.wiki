@@ -268,13 +268,77 @@ Link to the functional description: https://github.com/orgs/Magneto-Freelance/pr
 
 **3.5  Logical database requirements**
 
+1. Registration Form:
 
+a) Type of Information Used: User data (name, password, phone number, email, occupation).
+
+b) Frequency of Use: These data will be accessed frequently.
+
+c) Confidential Information: Accessible only to developers.
+
+d) All Users Will Have Log-In: All users will be required to have a login.
+
+e) Database Access: Only the backend will have access to the database with this information.
+
+f) Data Retention: All data must remain in the database indefinitely.
+
+2.  Login Form:
+
+a) For this form, email and password will be requested.
+
+b) These data will be queried each time the user logs in.
+
+c) Only the backend will have access to these data.
+
+d) All users will need to provide these data to log in.
+
+e) Two-factor authentication will be implemented to enhance account security.
+
+f) These data must be retained indefinitely.
+
+3. Freelancer Portfolio:
+a) The freelancer's portfolio, their descriptions, and social media links will be saved.
+
+b) The data will be used each time someone accesses the user's profile.
+
+c) All users within the platform will have access to this information.
+
+d) Only freelancers will have portfolios within the site.
+
+e) It will be verified that each freelancer's portfolio contains genuine works and is not fraudulent.
+
+f) These data must be retained indefinitely.
+
+4. Job Vacancies:
+
+a) The data used will include the type of vacancy and application requirements.
+
+b) These data will be used consistently within the site.
+
+c) All users will have access to them.
+
+d) Only companies will be able to post job vacancies.
+
+e) N/A.
+
+f) Job vacancies will remain active until a company removes them.
+
+5. Integrated chat.
+a) Mensagges.
+
+**3.6 Design constraints**
+
+The only constraint regarding the process is that it must always be kept in mind that the product must be physically identical to Magneto. This is to enhance the user experience and make it clear that the project is an extension of Magneto.
 
 
 
 _**4. Video**_
 
 Link: https://youtu.be/FJDjYj05W40?si=IwS6H-c_yv70ctOP
+
+5.  Project management
+
+Weekly team meetings will be held to analyze progress and update the Kanban board.
 
 
 
