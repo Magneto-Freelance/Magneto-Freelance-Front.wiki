@@ -79,6 +79,195 @@ c) The software must address the challenge freelancers face in finding jobs that
 
 d) The application should be compatible with both computers and mobile devices. Two-factor authentication will operate by sending a code to the user's registered email and requesting input.
 
+_**3. Specific requirements**_
+
+**3.1 External interfaces**
+
+**1. **
+**Main Interface:**
+
+Item Name: Home Page
+
+Purpose Description: Display job offers from companies in various fields, showcase the company name (Magneto Freelance), and provide buttons to access the login and registration forms.
+
+Source of Input or Destination of Output: Information about company job offers
+.
+Valid Range, Accuracy, and/or Tolerance: The page should load within a maximum of 1 second.
+
+Units of Measure: Seconds.
+
+Timing: The page load should be completed within 1 second.
+
+Relationships to Other Inputs/Outputs: Connections to the database to retrieve information on company job offers.
+
+Screen Formats/Organization: Clear and attractive design highlighting job offers and the company name.
+
+Window Formats/Organization: Single window for the home page.
+
+Data Formats: Information about company job offers in readable and appealing formats.
+
+Command Formats: Navigation buttons to access the login and registration forms.
+
+End Messages: Confirmation messages for successful loading or indicators of potential loading issues.
+
+**2. Registration Page:**
+
+Item Name: Registration Page
+
+Purpose Description: Users (Company or Freelancer) will input their data (Name, number, email, etc.) and register through the form. Upon submitting the form, the page should send the data to the backend and register it in the database within a maximum of one second.
+
+Source of Input or Destination of Output: User-entered registration data.
+
+Valid Range, Accuracy, and/or Tolerance: Data transmission and database registration should occur within a maximum of one second.
+
+Units of Measure: Seconds.
+
+Timing: The data submission and registration process should be completed within one second.
+
+Relationships to Other Inputs/Outputs: Interaction with the backend to process and store registration data.
+
+Screen Formats/Organization: User-friendly design with input fields for required registration information.
+
+Window Formats/Organization: Single window for the registration form.
+
+Data Formats: Structured format for transmitting user registration details to the backend.
+
+Command Formats: Submission button to send registration data.
+
+End Messages: Confirmation messages for successful registration or indicators of potential issues during the process.
+
+**3. Login Page:**
+
+Item Name: Login Page
+
+Purpose Description: The user must enter their email and password. Subsequently, the front end will send a request to the back end, which will check if the user is registered and, if so, initiate the login session. If not, an error message will be sent.
+
+Source of Input or Destination of Output: User-entered email and password.
+
+Valid Range, Accuracy, and/or Tolerance: The login process should occur seamlessly with accurate validation.
+
+Units of Measure: N/A.
+
+Timing: The login process should be prompt, without unnecessary delays.
+
+Relationships to Other Inputs/Outputs: Interaction between the front end and back end to verify user registration and initiate login.
+
+Screen Formats/Organization: Clear and concise design with input fields for email and password.
+
+Window Formats/Organization: Single window for the login interface.
+
+Data Formats: Structured data transmission for user authentication.
+
+Command Formats: Submission button to send login credentials.
+
+End Messages: Confirmation messages for successful login or error messages if login fails.
+
+**4.  Logged-in Session Page:**
+
+Item Name: Logged-in Session Page
+
+Purpose Description: Once the session is initiated, job offers aligned with the freelancer's interests will be loaded. If the user is a company, profiles of freelancers matching the company's interests will be displayed.
+
+Source of Input or Destination of Output: User session data, job offers, and freelancer profiles.
+
+Valid Range, Accuracy, and/or Tolerance: Data loading should occur promptly with accurate alignment to user interests.
+
+Units of Measure: N/A.
+
+Timing: The page should load relevant job offers or freelancer profiles promptly upon session initiation.
+
+Relationships to Other Inputs/Outputs: Interaction with the backend to fetch and display personalized job offers or freelancer profiles.
+
+Screen Formats/Organization: Well-organized design with sections for job offers or freelancer profiles.
+
+Window Formats/Organization: Single window for the logged-in session interface.
+
+Data Formats: Structured data presentation for job offers and freelancer profiles.
+
+Command Formats: N/A.
+
+End Messages: Continuous display of relevant job offers or freelancer profiles during the logged-in session.
+
+**5. Portfolio Registration Page:**
+
+Item Name: Portfolio Registration Page
+
+Purpose Description: For freelancers, there will be a section to upload their portfolio, provide a brief description of themselves, upload a photo, and include links to their LinkedIn or GitHub profiles.
+
+Source of Input or Destination of Output: Freelancer-entered portfolio data.
+
+Valid Range, Accuracy, and/or Tolerance: The portfolio registration process should handle data accurately and allow a reasonable range for portfolio content.
+
+Units of Measure: N/A.
+
+Timing: The page should facilitate seamless input of portfolio details.
+
+Relationships to Other Inputs/Outputs: Interaction with the backend to store and retrieve freelancer portfolio information.
+
+Screen Formats/Organization: Clearly defined sections for portfolio upload, personal description, photo upload, and link input.
+
+Window Formats/Organization: Single window for the portfolio registration interface.
+
+Data Formats: Structured data storage for freelancer portfolios.
+
+Command Formats: Submission button to send portfolio registration data.
+
+End Messages: Confirmation messages for successful portfolio registration or indicators of potential issues during the process.
+
+**6. Integrated Chat:**
+
+Item Name: Integrated Chat
+
+Purpose Description: The integrated chat feature will be available exclusively for companies, providing an easy means for them to communicate with freelancers of interest.
+
+Source of Input or Destination of Output: User-entered chat messages, specifically for companies.
+
+Valid Range, Accuracy, and/or Tolerance: Real-time or near-real-time communication with acceptable latency.
+
+Units of Measure: N/A.
+
+Timing: Messages should be sent and received promptly, ensuring a seamless communication experience.
+
+Relationships to Other Inputs/Outputs: Interaction with the backend to facilitate real-time messaging between companies and freelancers.
+
+Screen Formats/Organization: Clearly defined chat interface within the application, accessible for companies.
+
+Window Formats/Organization: Single window for the integrated chat interface.
+
+Data Formats: Structured data transmission for chat messages between companies and freelancers.
+
+Command Formats: User-friendly options for sending and receiving chat messages.
+
+End Messages: Confirmation messages for successful message transmission or indicators of potential issues during the communication process.
+
+**3.2. Functions**
+
+Link to the functional description: https://github.com/orgs/Magneto-Freelance/projects/2
+
+**3.3 Usability Requirements**
+
+1. The system must be fast and properly optimized.
+
+2. The system must be similar to our inspiration, Magneto.
+
+3. The system must have an instructional and user-friendly interface for everyone.
+
+4. The system must feature two-factor authentication to enhance reliability and security.
+
+5. The system must facilitate effective communication between freelancers and companies, aiming to improve hiring times.
+
+**3.4  Performance requirements**
+
+
+1. Each interface must load within a maximum of two seconds.
+2. Each submitted registration form must be stored in the database within a maximum of one second.
+3. Each login form must be queried and read within a maximum of one second.
+4. Every time a profile is updated, it must be updated in the database within a maximum of two seconds.
+5. When a user sends a message to another through the chat, this message must be delivered to the recipient within a maximum of one second.
+
+
+**3.5 **
+
 _**4. Video**_
 
 Link: https://youtu.be/FJDjYj05W40?si=IwS6H-c_yv70ctOP
