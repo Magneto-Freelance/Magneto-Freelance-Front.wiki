@@ -1,5 +1,49 @@
-Welcome to the Magneto-Freelance-Front wiki!
+Welcome to the Magneto-Freelance  wiki!
 
-1.Introduction
+_**1.Introduction**_
 
 1.1 Purpose
+
+Our purpose with this project is to create a website that improves the job search process for freelancers and helps companies find freelancers with the skills they need.
+
+1.2 Scope 
+
+a) Product Name: Magneto Freelance.
+
+b) The product will include login and registration features for both freelancers and companies. Freelancers will be able to showcase their portfolios and provide links to their social networks, enabling companies to contact them and display job vacancies.
+
+c) Our objective is to develop a robust Magneto extension, ensuring that freelancers and companies feel comfortable and secure while using our product.
+
+d) High-Level Architecture Link:https://www.canva.com/design/DAF9NOoRvdw/zEomFxmuWV-J8emymcZjjw/edit?utm_content=DAF9NOoRvdw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+_1.3 Product Overview_
+
+1.3.1 Product perspective
+
+
+Here's the corrected version of the text:
+
+a) The system will have five interfaces: the main page, the log-in page, the registration form, the chat interface, and the page displaying the freelancer's portfolio.
+
+b) Users will have access to all interfaces and will interact with forms and the chat feature.
+
+c) The hardware employed is a cloud server.
+
+d) The front-end will be developed using NEXTJS, and the backend will be implemented with FASTAPI-PYTHON.
+
+e) Communication will involve an integrated chat system for both companies and freelancers.
+
+f) The database utilized is MongoDB.
+
+g) CRUD operations will be performed with MongoDB.
+
+h) The application will be accessible on both computers and mobile devices.
+
+
+1.3.2 Product functions
+
+The product's function is to showcase freelancers' portfolios, display job vacancies for companies, and facilitate communication through an integrated chat feature on the website between freelancers and companies.
+
+1.3.3 
+
+
