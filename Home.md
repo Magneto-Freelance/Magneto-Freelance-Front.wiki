@@ -5,18 +5,14 @@ Welcome to the Magneto-Freelance  wiki!
 _**1.Introduction**_
 
 > **1.1 Purpose**
-
 > Our purpose with this project is to create a website that improves the job search process for freelancers and helps employers find freelancers with the skills they need.
 
 **1.2 Scope**
 
-a) Product Name: Magneto Freelance.
-
-b) The product will include login and registration features for both freelancers and employers. Freelancers will be able to showcase their portfolios and provide links to their social networks, enabling employers to contact them and display job vacancies.
-
-c) Our objective is to develop a robust Magneto extension, ensuring that freelancers and employers feel comfortable and secure while using our product.
-
-d) High-Level Architecture Link:https://www.canva.com/design/DAF83g7Ly9A/7qfNuBf5ecgU8vZQ1ccWGw/edit?utm_content=DAF83g7Ly9A&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+> a) Product Name: Magneto Freelance.
+> b) The product will include login and registration features for both freelancers and employers. Freelancers will be able to showcase their portfolios and provide links to their social networks, enabling employers to contact them and display job vacancies.
+> c) Our objective is to develop a robust Magneto extension, ensuring that freelancers and employers feel comfortable and secure while using our product.
+> d) High-Level Architecture Link:https://www.canva.com/design/DAF83g7Ly9A/7qfNuBf5ecgU8vZQ1ccWGw/edit?utm_content=DAF83g7Ly9A&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 **_1.3 Product Overview_**
 
