@@ -274,6 +274,7 @@ Link: https://youtu.be/FJDjYj05W40?si=IwS6H-c_yv70ctOP
 5.  Project management
 
 Weekly team meetings will be held to analyze progress and update the Kanban board.
+Mockup: https://www.figma.com/file/qyVsUjNKYN0cbY9WXJq1xj/Magneto-Freelance?type=design&node-id=26%3A79&mode=design&t=uFr88frjXAKmgGyU-1
 
 
 
