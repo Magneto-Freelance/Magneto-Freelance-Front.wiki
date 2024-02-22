@@ -1,18 +1,20 @@
 Welcome to the Magneto-Freelance  wiki!
 
+***
+
 _**1.Introduction**_
 
-**1.1 Purpose**
+> **1.1 Purpose**
 
-Our purpose with this project is to create a website that improves the job search process for freelancers and helps companies find freelancers with the skills they need.
+> Our purpose with this project is to create a website that improves the job search process for freelancers and helps employers find freelancers with the skills they need.
 
 **1.2 Scope**
 
 a) Product Name: Magneto Freelance.
 
-b) The product will include login and registration features for both freelancers and companies. Freelancers will be able to showcase their portfolios and provide links to their social networks, enabling companies to contact them and display job vacancies.
+b) The product will include login and registration features for both freelancers and employers. Freelancers will be able to showcase their portfolios and provide links to their social networks, enabling employers to contact them and display job vacancies.
 
-c) Our objective is to develop a robust Magneto extension, ensuring that freelancers and companies feel comfortable and secure while using our product.
+c) Our objective is to develop a robust Magneto extension, ensuring that freelancers and employers feel comfortable and secure while using our product.
 
 d) High-Level Architecture Link:https://www.canva.com/design/DAF83g7Ly9A/7qfNuBf5ecgU8vZQ1ccWGw/edit?utm_content=DAF83g7Ly9A&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
@@ -28,7 +30,7 @@ c) The hardware employed is a cloud server.
 
 d) The front-end will be developed using NEXTJS, and the backend will be implemented with FASTAPI-PYTHON.
 
-e) Communication will involve an integrated chat system for both companies and freelancers.
+e) Communication will involve an integrated chat system for both employers and freelancers.
 
 f) The database utilized is MongoDB.
 
@@ -39,11 +41,11 @@ h) The application will be accessible on both computers and mobile devices.
 
 _1.3.2 Product functions_
 
-The product's function is to showcase freelancers' portfolios, display job vacancies for companies, and facilitate communication through an integrated chat feature on the website between freelancers and companies.
+The product's function is to showcase freelancers' portfolios, display job vacancies for employers, and facilitate communication through an integrated chat feature on the website between freelancers and employers.
 
 **1.3.3  User characteristics**
 
-Our objective users are individuals working as freelancers seeking job opportunities, as well as companies searching for freelance professionals.
+Our objective users are individuals working as freelancers seeking job opportunities, as well as employers searching for freelance professionals.
 
 **1.3.4 Limitations**
 
@@ -69,6 +71,22 @@ j) Two-factor authentication.
 
 k) Users must have education or qualifications in the field they are seeking employment.
 
+**_1.4 Definitions_**
+
+Frontend:
+
+Backend:
+
+Scalable
+
+Usability
+
+Responsive
+
+Two-factor authentication
+
+Reliability
+
 _**2. References**_
 
 a) The input and output data will consist of portfolios and job vacancies entered by users and stored in the database.
@@ -88,9 +106,9 @@ _**3. Specific requirements**_
 
 Item Name: Home Page
 
-Purpose Description: Display job offers from companies in various fields, showcase the company name (Magneto Freelance), and provide buttons to access the login and registration forms.
+Purpose Description: Display job offers from employers in various fields, showcase the company name (Magneto Freelance), and provide buttons to access the login and registration forms.
 
-Source of Input or Destination of Output: Information about company job offers
+Source of Input or Destination of Output: Information about employers job offers
 .
 Valid Range, Accuracy, and/or Tolerance: The page should load within a maximum of 1 second.
 
@@ -98,13 +116,13 @@ Units of Measure: Seconds.
 
 Timing: The page load should be completed within 1 second.
 
-Relationships to Other Inputs/Outputs: Connections to the database to retrieve information on company job offers.
+Relationships to Other Inputs/Outputs: Connections to the database to retrieve information on employers job offers.
 
-Screen Formats/Organization: Clear and attractive design highlighting job offers and the company name.
+Screen Formats/Organization: Clear and attractive design highlighting job offers and the employer name.
 
 Window Formats/Organization: Single window for the home page.
 
-Data Formats: Information about company job offers in readable and appealing formats.
+Data Formats: Information about employers job offers in readable and appealing formats.
 
 Command Formats: Navigation buttons to access the login and registration forms.
 
@@ -114,7 +132,7 @@ End Messages: Confirmation messages for successful loading or indicators of pote
 
 Item Name: Registration Page
 
-Purpose Description: Users (Company or Freelancer) will input their data (Name, number, email, etc.) and register through the form. Upon submitting the form, the page should send the data to the backend and register it in the database within a maximum of one second.
+Purpose Description: Users (Employer or Freelancer) will input their data (Name, number, email, etc.) and register through the form. Upon submitting the form, the page should send the data to the backend and register it in the database within a maximum of one second.
 
 Source of Input or Destination of Output: User-entered registration data.
 
@@ -166,7 +184,9 @@ End Messages: Confirmation messages for successful login or error messages if lo
 
 Item Name: Logged-in Session Page
 
-Purpose Description: Once the session is initiated, job offers aligned with the freelancer's interests will be loaded. If the user is a company, profiles of freelancers matching the company's interests will be displayed.
+Purpose Description: Once the session is initiated, job offers aligned with the freelancer's interests will be loaded. If the user is an employer, profiles of freelancers matching the employer's interests will be displayed.
+
+***
 
 Source of Input or Destination of Output: User session data, job offers, and freelancer profiles.
 
@@ -218,9 +238,9 @@ End Messages: Confirmation messages for successful portfolio registration or ind
 
 Item Name: Integrated Chat
 
-Purpose Description: The integrated chat feature will be available exclusively for companies, providing an easy means for them to communicate with freelancers of interest.
+Purpose Description: The integrated chat feature will be available exclusively for employers, providing an easy means for them to communicate with freelancers of interest.
 
-Source of Input or Destination of Output: User-entered chat messages, specifically for companies.
+Source of Input or Destination of Output: User-entered chat messages, specifically for employers.
 
 Valid Range, Accuracy, and/or Tolerance: Real-time or near-real-time communication with acceptable latency.
 
@@ -228,13 +248,13 @@ Units of Measure: N/A.
 
 Timing: Messages should be sent and received promptly, ensuring a seamless communication experience.
 
-Relationships to Other Inputs/Outputs: Interaction with the backend to facilitate real-time messaging between companies and freelancers.
+Relationships to Other Inputs/Outputs: Interaction with the backend to facilitate real-time messaging between employers and freelancers.
 
-Screen Formats/Organization: Clearly defined chat interface within the application, accessible for companies.
+Screen Formats/Organization: Clearly defined chat interface within the application, accessible for employers.
 
 Window Formats/Organization: Single window for the integrated chat interface.
 
-Data Formats: Structured data transmission for chat messages between companies and freelancers.
+Data Formats: Structured data transmission for chat messages between employers and freelancers.
 
 Command Formats: User-friendly options for sending and receiving chat messages.
 
@@ -254,7 +274,7 @@ Link to the functional description: https://github.com/orgs/Magneto-Freelance/pr
 
 4. The system must feature two-factor authentication to enhance reliability and security.
 
-5. The system must facilitate effective communication between freelancers and companies, aiming to improve hiring times.
+5. The system must facilitate effective communication between freelancers and employers, aiming to improve hiring times.
 
 **3.4  Performance requirements**
 
@@ -317,11 +337,11 @@ b) These data will be used consistently within the site.
 
 c) All users will have access to them.
 
-d) Only companies will be able to post job vacancies.
+d) Only employers will be able to post job vacancies.
 
 e) N/A.
 
-f) Job vacancies will remain active until a company removes them.
+f) Job vacancies will remain active until an employer removes them.
 
 5. Integrated chat.
 a) Mensagges.
