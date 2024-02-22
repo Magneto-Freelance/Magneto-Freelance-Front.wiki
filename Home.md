@@ -14,7 +14,7 @@ b) The product will include login and registration features for both freelancers
 
 c) Our objective is to develop a robust Magneto extension, ensuring that freelancers and companies feel comfortable and secure while using our product.
 
-d) High-Level Architecture Link:https://www.canva.com/design/DAF9NOoRvdw/zEomFxmuWV-J8emymcZjjw/edit?utm_content=DAF9NOoRvdw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+d) High-Level Architecture Link:https://www.canva.com/design/DAF83g7Ly9A/7qfNuBf5ecgU8vZQ1ccWGw/edit?utm_content=DAF83g7Ly9A&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 **_1.3 Product Overview_**
 
