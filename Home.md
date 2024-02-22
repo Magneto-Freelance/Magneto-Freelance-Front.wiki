@@ -1,5 +1,2 @@
-_**Welcome to the Magneto-Freelance  wiki!**_
-
-
-
-
+**Welcome to the Magneto-Freelance  wiki!**
+Feel free to search for the information you need!
