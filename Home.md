@@ -6,7 +6,7 @@ _**1.Introduction**_
 
 Our purpose with this project is to create a website that improves the job search process for freelancers and helps companies find freelancers with the skills they need.
 
-**1.2 Scope **
+**1.2 Scope**
 
 a) Product Name: Magneto Freelance.
 
@@ -20,7 +20,7 @@ d) High-Level Architecture Link:https://www.canva.com/design/DAF83g7Ly9A/7qfNuBf
 
 _1.3.1 Product perspective_
 
-a) The system will have five interfaces: the main page, the log-in page, the registration form, the chat interface, and the page displaying the freelancer's portfolio.
+a) The system will have five interfaces: the main page (the job offers page), the log-in page, the registration form, the chat interface, and the page displaying the freelancer's portfolio.
 
 b) Users will have access to all interfaces and will interact with forms and the chat feature.
 
